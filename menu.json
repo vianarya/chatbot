@@ -1,0 +1,13 @@
+{
+  "restaurant": "McDonald's Indonesia",
+  "menu": [
+    {"id": 1, "nama": "Big Mac", "kategori": "Burger", "harga": 45000},
+    {"id": 2, "nama": "Cheeseburger", "kategori": "Burger", "harga": 32000},
+    {"id": 3, "nama": "McNuggets 6 pcs", "kategori": "Snack", "harga": 35000},
+    {"id": 4, "nama": "French Fries Large", "kategori": "Snack", "harga": 25000},
+    {"id": 5, "nama": "McFlurry Oreo", "kategori": "Dessert", "harga": 18000},
+    {"id": 6, "nama": "Coca Cola Large", "kategori": "Minuman", "harga": 15000},
+    {"id": 7, "nama": "PaNas 1 (Nasi + Ayam + Tehbotol)", "kategori": "Paket", "harga": 40000},
+    {"id": 8, "nama": "Happy Meal Burger", "kategori": "Paket Anak", "harga": 38000}
+  ]
+}
